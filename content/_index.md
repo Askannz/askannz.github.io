@@ -6,7 +6,7 @@ title = "About me"
 
 My name is Robin Lange, I go online by Gazoche or Askannz.
 
-I was born in mainland France but lived most of my life overseas, first in [New Caledonia](https://en.wikipedia.org/wiki/New_Caledonia) then 7 years in Singapore and Australia. I now reside in southern France, where I work remotely as an MLops Engineer for the French ag-tech startup [Hyperplan](https://www.hyperplan.ag/).
+I was born in mainland France but lived most of my life overseas, first growing up in [New Caledonia](https://en.wikipedia.org/wiki/New_Caledonia) then living in Singapore and then Australia for 7 years. I now reside in southern France, where I work remotely as an MLops Engineer for the French ag-tech startup [Hyperplan](https://www.hyperplan.ag/).
 
 My previous work experience includes the Singapore-based startup [See-Mode Technologies](https://www.see-mode.com/), specialized in AI analysis of medical images. I was present at the company's inception (as the first employee) and worked there for almost 7 years helping to build it from the ground up. See-Mode has since been [acquired](https://www.radnet.com/about-radnet/news/radnet-inc-acquires-see-mode-technologies-for-innovation-in-ai-powered-ultrasound-diagnostics) by the large US Radiology chain RadNet.
 
